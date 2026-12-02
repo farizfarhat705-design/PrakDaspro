@@ -40,10 +40,15 @@ public class bioskop10 {
         for (int i = 0; i < penonton[2].length; i++) {
             System.out.println(penonton[2][i]);
         }
-         // Pertanyaan 9 
+        // Pertanyaan 9
         System.out.println("Penonton pada baris ke-3: ");
         for (String i : penonton[2]) {
             System.out.println(i);
+        }
+        // Pertanyaan 10 
+        System.out.println("\n--- Pertanyaan 10 ---");
+        for (int i = 0; i < penonton.length; i++) {
+            System.out.println("Penonton pada baris ke-" + (i + 1) + ": " + String.join(", ", penonton[i]));
         }
 
     }

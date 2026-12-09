@@ -48,7 +48,19 @@ public class Kafe10 {
             int hargaTotal = hargaItems[pilihanMenu - 1] * banyakItem;
             return hargaTotal;
         }
-        
+        public static void main(String[] args) {
+            Scanner Fariz = new Scanner(System.in);
+            Menu("Andi" , true);
+
+            System.out.print("\nMasukan nomor menu yang ingin Anda Pesan :");
+            int pilihanMenu = Fariz.nextInt();
+            System.out.print("Masukan Junmlah item yang ingin dipesan : ");
+            int banyakItem = Fariz.nextInt();
+
+            int totalBayar = hitungTotalHargaNoAbsen(pilihanMenu, banyakItem);
+
+            System.out.println("Total Harga untuk pesanan Anda: Rp" + totalBayar);
+        }
         
 
     }

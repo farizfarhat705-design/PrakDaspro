@@ -42,7 +42,12 @@ public class Kafe10 {
         System.out.println("==========================");
         System.out.println("Silakan Pilih Menu Yang Anda Inginkan");
 
-        
+        public static int hitungTotalHargaNoAbsen(int pilihanMenu, int banyakItem) {
+            int[] hargaItems = {15000, 20000, 22000, 12000, 10000, 18000}
+
+            int hargaTotal = hargaItems[pilihanMenu - 1] * banyakItem;
+            return hargaTotal;
+        }
         
         
 
